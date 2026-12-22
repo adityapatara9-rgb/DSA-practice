@@ -1,0 +1,107 @@
+STRIVER A2Z - PATTERNS 11 to 22 (sirf expected output, code khud likhna hai)
+Har pattern ko print<number>(int n) function mein banao.
+Tip: pehle har row ke spaces / chars gino, table banao, phir formula nikalo.
+
+--------------------------------------------------
+Pattern 11: Binary Number Triangle (n = 5)
+1
+01
+101
+0101
+10101
+
+--------------------------------------------------
+Pattern 12: Number Crown (n = 4)
+1      1
+12    21
+123  321
+12344321
+
+--------------------------------------------------
+Pattern 13: Increasing Number Triangle (n = 5)
+1
+2 3
+4 5 6
+7 8 9 10
+11 12 13 14 15
+
+--------------------------------------------------
+Pattern 14: Increasing Letter Triangle (n = 5)
+A
+AB
+ABC
+ABCD
+ABCDE
+
+--------------------------------------------------
+Pattern 15: Reverse Letter Triangle (n = 5)
+ABCDE
+ABCD
+ABC
+AB
+A
+
+--------------------------------------------------
+Pattern 16: Alpha-Ramp (n = 5)
+A
+BB
+CCC
+DDDD
+EEEEE
+
+--------------------------------------------------
+Pattern 17: Alpha-Hill (n = 4)
+   A
+  ABA
+ ABCBA
+ABCDCBA
+
+--------------------------------------------------
+Pattern 18: Alpha-Triangle (n = 5)
+E
+D E
+C D E
+B C D E
+A B C D E
+
+--------------------------------------------------
+Pattern 19: Symmetric-Void (n = 5)
+**********
+****  ****
+***    ***
+**      **
+*        *
+*        *
+**      **
+***    ***
+****  ****
+**********
+
+--------------------------------------------------
+Pattern 20: Symmetric-Butterfly (n = 5)
+*        *
+**      **
+***    ***
+****  ****
+**********
+****  ****
+***    ***
+**      **
+*        *
+
+--------------------------------------------------
+Pattern 21: Hollow Rectangle (n = 4)
+****
+*  *
+*  *
+****
+
+--------------------------------------------------
+Pattern 22: Number Square (n = 4)
+4444444
+4333334
+4322234
+4321234
+4322234
+4333334
+4444444
