@@ -211,7 +211,7 @@ void print7(int n){
     }
 // lcm
   void print8(int n1, int n2){
-    if(n1 == 0 || n2 == 0){
+  if(n1 == 0 || n2 == 0){
         cout << 0;
         return;
     }

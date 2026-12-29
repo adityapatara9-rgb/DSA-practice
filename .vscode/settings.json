@@ -1,0 +1,7 @@
+{
+    "editor.inlineSuggest.enabled": false,
+    "code-runner.executorMap": {
+        "cpp": "cd $dir ; if ($?) { g++ $fileName -o $fileNameWithoutExt } ; if ($?) { Get-Content '$workspaceRoot\\FILES\\input.txt' | .\\$fileNameWithoutExt.exe | Out-File -Encoding ascii '$workspaceRoot\\FILES\\output.txt' }"
+    },
+    "code-runner.saveFileBeforeRun": true
+}
